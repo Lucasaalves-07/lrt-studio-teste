@@ -4,14 +4,21 @@ O LRT Studio automatiza tarefas repetitivas de conform, online e VFX no **DaVinc
 
 Esta página distribui **versões de teste**. Use sempre uma **cópia** do projeto.
 
-## ⬇️ Download — versão 2.7.0
+## ⬇️ Download — versão 2.7.1
 
 | Sistema | Download direto |
 |---|---|
-| **macOS** | [LRT_Studio_2.7.0_Teste_macOS.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_macOS.zip) |
-| **Windows** | [LRT_Studio_2.7.0_Teste_Windows.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_Windows.zip) |
+| **macOS** | [LRT_Studio_2.7.1_Teste_macOS.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.1_Teste_macOS.zip) |
+| **Windows** | [LRT_Studio_2.7.1_Teste_Windows.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.1_Teste_Windows.zip) |
 
 Não precisa de conta no GitHub. Para conferir a integridade do download, use [`SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+
+**Novidade da 2.7.1:** *Settings > Open Notion center* já abre o formulário para relatar problemas, sem configurar nada.
+
+<details><summary>Versão anterior (2.7.0)</summary>
+
+[macOS](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_macOS.zip) · [Windows](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_Windows.zip)
+</details>
 
 ## Antes de instalar
 
@@ -30,7 +37,7 @@ Para desinstalar, use `Desinstalar LRT Studio` no mesmo pacote. Ele não mexe no
 
 ## Relatar problemas
 
-Use **Help > Send Feedback** no LRT Studio ou fale diretamente com quem te enviou o link. Informe o sistema, a versão do Resolve e o que aconteceu.
+Use **Help > Send Feedback** ou **Settings > Open Notion center** no LRT Studio (os dois abrem o formulário de feedback), ou fale diretamente com quem te enviou o link. Informe o sistema, a versão do Resolve e o que aconteceu.
 
 ⚠️ **Não publique logs, prints de projetos ou nomes de clientes em issues públicas** deste repositório.
 
