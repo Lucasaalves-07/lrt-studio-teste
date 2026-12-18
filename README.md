@@ -13,6 +13,8 @@ Esta página distribui **versões de teste**. Use sempre uma **cópia** do proje
 
 Não precisa de conta no GitHub. Para conferir a integridade do download, use [`SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
+📖 **[Mini guia de uso de cada ferramenta](downloads/GUIA_DE_USO.md)**: Import Markers, Marker Manager, VFX Pull, EXR Import e Conform Studio.
+
 **Novidade da 2.7.1:** *Settings > Open Notion center* já abre o formulário para relatar problemas, sem configurar nada.
 
 ## Antes de instalar
