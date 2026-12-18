@@ -15,11 +15,6 @@ Não precisa de conta no GitHub. Para conferir a integridade do download, use [`
 
 **Novidade da 2.7.1:** *Settings > Open Notion center* já abre o formulário para relatar problemas, sem configurar nada.
 
-<details><summary>Versão anterior (2.7.0)</summary>
-
-[macOS](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_macOS.zip) · [Windows](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_Windows.zip)
-</details>
-
 ## Antes de instalar
 
 1. **DaVinci Resolve Studio 20** (a versão gratuita não aceita scripts externos).
