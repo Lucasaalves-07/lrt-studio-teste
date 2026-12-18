@@ -4,16 +4,14 @@ O LRT Studio automatiza tarefas repetitivas de conform, online e VFX no **DaVinc
 
 Esta página distribui **versões de teste**. Use sempre uma **cópia** do projeto.
 
-## ⬇️ Download
+## ⬇️ Download — versão 2.7.0
 
-Baixe a versão mais recente na página de **[Releases](https://github.com/Lucasaalves-07/lrt-studio-teste/releases/latest)**:
-
-| Sistema | Arquivo |
+| Sistema | Download direto |
 |---|---|
-| macOS | `LRT_Studio_<versão>_Teste_macOS.zip` |
-| Windows | `LRT_Studio_<versão>_Teste_Windows.zip` |
+| **macOS** | [LRT_Studio_2.7.0_Teste_macOS.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_macOS.zip) |
+| **Windows** | [LRT_Studio_2.7.0_Teste_Windows.zip](https://github.com/Lucasaalves-07/lrt-studio-teste/raw/main/downloads/LRT_Studio_2.7.0_Teste_Windows.zip) |
 
-Cada release traz `SHA256SUMS.txt` para conferir a integridade do download.
+Não precisa de conta no GitHub. Para conferir a integridade do download, use [`SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
 ## Antes de instalar
 
